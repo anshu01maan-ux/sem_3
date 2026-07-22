@@ -1,0 +1,40 @@
+body {
+  font-family: sans-serif;
+  background-color:aquamarine;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 220px;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+h2 {
+  margin: 10px 0 4px;
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 4px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.role {
+  color: #0066cc;
+  font-weight: bold;
+}
